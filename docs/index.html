@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050d22">
   <title>PhotoSearcher — separe suas fotos de surf por pessoa</title>
   <meta name="description" content="Programa para Mac e Windows que reconhece cada surfista pelo rosto e pela roupa, separa as fotos em pastas e monta mosaicos protegidos para o cliente escolher.">
   <meta property="og:title" content="PhotoSearcher">
@@ -13,13 +14,24 @@
 </head>
 <body>
   <header class="topo">
-    <a class="marca" href="#"><img src="icone.png" alt="" width="34" height="34"> PhotoSearcher</a>
+    <a class="marca" href="#"><img src="icone.png" alt="" width="36" height="36"> <span>PhotoSearcher</span></a>
     <nav>
       <a href="#como">Como funciona</a>
       <a href="#instalar">Instalação</a>
       <a class="botao pequeno" href="#baixar">Baixar</a>
     </nav>
   </header>
+  <div class="ondas-topo" aria-hidden="true">
+    <svg viewBox="0 0 2400 70" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="gOndaTopo" x1="0" x2="1"><stop offset="0" stop-color="#4ea8ff" stop-opacity="0"/><stop offset=".25" stop-color="#8cc8ff" stop-opacity=".9"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".8"/><stop offset=".75" stop-color="#8cc8ff" stop-opacity=".9"/><stop offset="1" stop-color="#4ea8ff" stop-opacity="0"/></linearGradient>
+      </defs>
+      <path class="onda o3" d="M0 40 Q300 18 600 40 T1200 40 T1800 40 T2400 40 V70 H0 Z" fill="#4ea8ff" fill-opacity=".07"/>
+      <path class="onda o2" d="M0 46 Q150 30 300 46 T600 46 T900 46 T1200 46 T1500 46 T1800 46 T2100 46 T2400 46 V70 H0 Z" fill="#8cc8ff" fill-opacity=".08"/>
+      <path class="onda" d="M0 34 Q150 16 300 34 T600 34 T900 34 T1200 34 T1500 34 T1800 34 T2100 34 T2400 34" fill="none" stroke="url(#gOndaTopo)" stroke-width="1.4"/>
+      <path class="onda o2" d="M0 42 Q100 32 200 42 T400 42 T600 42 T800 42 T1000 42 T1200 42 T1400 42 T1600 42 T1800 42 T2000 42 T2200 42 T2400 42" fill="none" stroke="#8cc8ff" stroke-opacity=".35" stroke-width="1"/>
+    </svg>
+  </div>
 
   <main>
     <section class="hero">
@@ -113,6 +125,14 @@
   <footer>
     <p>PhotoSearcher · <a id="linkReleases" href="https://github.com/paulagpoulos/PhotoSearcher-updates/releases">todas as versões no GitHub</a></p>
   </footer>
+
+  <div class="ondas-fundo" aria-hidden="true">
+    <svg viewBox="0 0 2400 160" preserveAspectRatio="none">
+      <path class="onda o3" d="M0 60 Q300 26 600 60 T1200 60 T1800 60 T2400 60 V160 H0 Z" fill="#1d4fa8" fill-opacity=".35"/>
+      <path class="onda o2" d="M0 90 Q150 64 300 90 T600 90 T900 90 T1200 90 T1500 90 T1800 90 T2100 90 T2400 90 V160 H0 Z" fill="#2a6cd6" fill-opacity=".28"/>
+      <path class="onda" d="M0 118 Q100 100 200 118 T400 118 T600 118 T800 118 T1000 118 T1200 118 T1400 118 T1600 118 T1800 118 T2000 118 T2200 118 T2400 118 V160 H0 Z" fill="#4ea8ff" fill-opacity=".22"/>
+    </svg>
+  </div>
 
   <script src="app.js"></script>
 </body>
