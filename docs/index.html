@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhotoSearcher — separe suas fotos de surf por pessoa</title>
+  <meta name="description" content="Programa para Mac e Windows que reconhece cada surfista pelo rosto e pela roupa, separa as fotos em pastas e monta mosaicos protegidos para o cliente escolher.">
+  <meta property="og:title" content="PhotoSearcher">
+  <meta property="og:description" content="Separe as fotos de surf por pessoa e envie mosaicos protegidos para o cliente.">
+  <meta property="og:image" content="icone.png">
+  <link rel="icon" href="icone.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="#"><img src="icone.png" alt="" width="34" height="34"> PhotoSearcher</a>
+    <nav>
+      <a href="#como">Como funciona</a>
+      <a href="#instalar">Instalação</a>
+      <a class="botao pequeno" href="#baixar">Baixar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-texto">
+        <p class="selo">Para fotógrafos de surf · Mac e Windows</p>
+        <h1>Cada surfista na sua pasta.<br><span>Sem procurar foto por foto.</span></h1>
+        <p class="lead">O PhotoSearcher lê as sessões do seu HD externo, reconhece cada pessoa pelo rosto e pela
+          roupa ou prancha, separa as fotos em subpastas e monta um mosaico protegido para você mandar ao cliente.</p>
+        <div class="acoes">
+          <a id="botaoPrincipal" class="botao grande" href="#baixar">Baixar o PhotoSearcher</a>
+          <span id="versaoTexto" class="versao">Buscando a versão mais recente…</span>
+        </div>
+        <p id="outroSistema" class="dica"><a href="#baixar">Outros sistemas</a></p>
+      </div>
+      <div class="hero-arte" aria-hidden="true">
+        <div class="mosaico">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          <b>AMOSTRA</b>
+        </div>
+      </div>
+    </section>
+
+    <section id="como" class="secao">
+      <h2>Como funciona</h2>
+      <div class="passos">
+        <article>
+          <span class="num">1</span>
+          <h3>Escolha a pasta do HD</h3>
+          <p>Aponte a pasta principal das sessões. O programa encontra sozinho as pastas que ainda não foram vistas.</p>
+        </article>
+        <article>
+          <span class="num">2</span>
+          <h3>Ele separa por pessoa</h3>
+          <p>Em segundo plano, reconhece rosto, roupa e prancha — inclusive nas fotos dentro d'água — e cria uma
+            subpasta para cada surfista.</p>
+        </article>
+        <article>
+          <span class="num">3</span>
+          <h3>Mande o mosaico</h3>
+          <p>Um clique monta o mosaico de cada pessoa, em baixa qualidade e com a sua marca d'água, pronto para o
+            cliente escolher o que comprar.</p>
+        </article>
+      </div>
+      <ul class="garantias">
+        <li><strong>Funciona sem internet.</strong> As fotos nunca saem do seu computador.</li>
+        <li><strong>Nada se perde.</strong> O botão Desfazer devolve cada foto ao lugar original.</li>
+        <li><strong>Sem conta e sem login.</strong> É só instalar e usar.</li>
+      </ul>
+    </section>
+
+    <section id="baixar" class="secao">
+      <h2>Baixar</h2>
+      <p id="statusDownload" class="dica">Buscando os instaladores…</p>
+      <div id="cartoes" class="cartoes">
+        <!-- preenchido pelo app.js -->
+      </div>
+      <details class="qual-mac">
+        <summary>Não sabe qual é o seu Mac?</summary>
+        <p>Abra o menu Apple &gt; <strong>Sobre Este Mac</strong>. Se aparecer <em>Chip Apple M…</em>, baixe a versão
+          <strong>chip Apple</strong>. Se aparecer <em>Processador Intel</em>, baixe a versão <strong>Intel</strong>.</p>
+      </details>
+    </section>
+
+    <section id="instalar" class="secao">
+      <h2>Instalação</h2>
+      <div class="instrucoes">
+        <article>
+          <h3>Mac</h3>
+          <ol>
+            <li>Abra o arquivo <code>.dmg</code> e arraste o <strong>PhotoSearcher</strong> para <strong>Aplicativos</strong>.</li>
+            <li>Na primeira vez, o macOS avisa que não consegue verificar o app. Clique em <strong>OK</strong>, abra
+              <strong>Ajustes do Sistema &gt; Privacidade e Segurança</strong>, role até o fim e clique em
+              <strong>Abrir Mesmo Assim</strong>.</li>
+            <li>Se o Mac perguntar se o PhotoSearcher pode acessar o HD externo, clique em <strong>Permitir</strong>.</li>
+          </ol>
+        </article>
+        <article>
+          <h3>Windows</h3>
+          <ol>
+            <li>Rode o instalador <code>.exe</code> (não precisa de senha de administrador).</li>
+            <li>Se aparecer <em>"O Windows protegeu o computador"</em>, clique em <strong>Mais informações &gt;
+              Executar assim mesmo</strong>.</li>
+            <li>Prefere não instalar? Baixe a versão <strong>portátil</strong> (<code>.zip</code>), descompacte e abra
+              o <code>PhotoSearcher.exe</code>.</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>PhotoSearcher · <a id="linkReleases" href="https://github.com/paulagpoulos/PhotoSearcher-updates/releases">todas as versões no GitHub</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

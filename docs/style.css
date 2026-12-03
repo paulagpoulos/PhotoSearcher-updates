@@ -1,0 +1,111 @@
+:root {
+  --fundo: #0f141a;
+  --card: #18202a;
+  --borda: #263241;
+  --texto: #e6edf3;
+  --suave: #8b98a8;
+  --azul: #1fa3d6;
+  --laranja: #f39c34;
+  --largura: 1120px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--fundo); color: var(--texto);
+  font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--azul); }
+code { background: #0b1016; padding: 2px 7px; border-radius: 6px; color: #9fd3ea; font-size: .9em; }
+
+/* Topo */
+.topo {
+  max-width: var(--largura); margin: 0 auto; padding: 18px 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.marca { display: flex; align-items: center; gap: 10px; color: var(--texto); text-decoration: none; font-weight: 700; font-size: 19px; }
+.marca img { border-radius: 8px; }
+.topo nav { display: flex; align-items: center; gap: 22px; }
+.topo nav a { color: var(--suave); text-decoration: none; font-size: 15px; }
+.topo nav a:hover { color: var(--texto); }
+.topo nav a.botao { color: #fff; }
+
+main { max-width: var(--largura); margin: 0 auto; padding: 0 24px; }
+
+/* Botões */
+.botao {
+  display: inline-block; background: var(--azul); color: #fff; text-decoration: none; font-weight: 600;
+  border-radius: 10px; padding: 10px 18px; transition: filter .15s, transform .15s;
+}
+.botao:hover { filter: brightness(1.12); }
+.botao.grande { font-size: 18px; padding: 15px 28px; }
+.botao.pequeno { padding: 7px 14px; font-size: 14px; }
+.botao.secundario { background: #222c38; border: 1px solid var(--borda); }
+.botao.desativado { background: #222c38; color: var(--suave); pointer-events: none; }
+
+/* Hero */
+.hero { display: grid; grid-template-columns: 1.25fr 1fr; gap: 48px; align-items: center; padding: 56px 0 72px; }
+.selo { color: var(--laranja); font-weight: 600; font-size: 14px; letter-spacing: .02em; margin: 0 0 14px; }
+.hero h1 { font-size: clamp(32px, 4.6vw, 52px); line-height: 1.1; margin: 0 0 20px; letter-spacing: -.02em; }
+.hero h1 span { color: var(--azul); }
+.lead { color: #c3ccd6; font-size: 18px; margin: 0 0 30px; max-width: 34em; }
+.acoes { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.versao { color: var(--suave); font-size: 14px; }
+.dica { color: var(--suave); font-size: 14px; margin: 14px 0 0; }
+
+.hero-arte { display: flex; justify-content: center; }
+.mosaico {
+  position: relative; width: min(380px, 100%); aspect-ratio: 1; padding: 12px; border-radius: 18px;
+  background: var(--card); border: 1px solid var(--borda);
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+  box-shadow: 0 30px 80px rgba(0,0,0,.45);
+}
+.mosaico i { border-radius: 8px; background: linear-gradient(160deg, #2a6f8f, #0f3a52 55%, #c4873a); filter: blur(.4px); }
+.mosaico i:nth-child(2n) { background: linear-gradient(200deg, #1fa3d6, #11506d 60%, #e3b26b); }
+.mosaico i:nth-child(3n) { background: linear-gradient(140deg, #f39c34, #6b3d18 45%, #1b6f93); }
+.mosaico b {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  font-size: 44px; letter-spacing: .2em; color: rgba(255,255,255,.28); transform: rotate(-24deg); pointer-events: none;
+}
+
+/* Seções */
+.secao { padding: 56px 0; border-top: 1px solid var(--borda); }
+.secao h2 { font-size: 30px; margin: 0 0 26px; letter-spacing: -.01em; }
+.passos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.passos article, .instrucoes article, .cartao {
+  background: var(--card); border: 1px solid var(--borda); border-radius: 14px; padding: 22px 24px;
+}
+.passos h3, .instrucoes h3 { margin: 10px 0 8px; font-size: 19px; }
+.passos p { margin: 0; color: #c3ccd6; }
+.num {
+  display: inline-flex; width: 34px; height: 34px; border-radius: 50%; align-items: center; justify-content: center;
+  background: rgba(31,163,214,.15); color: var(--azul); font-weight: 700;
+}
+.garantias { list-style: none; padding: 0; margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 12px 32px; color: #c3ccd6; }
+.garantias li::before { content: "✓"; color: var(--laranja); font-weight: 700; margin-right: 8px; }
+
+/* Downloads */
+.cartoes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 18px; }
+.cartao { display: flex; flex-direction: column; gap: 6px; }
+.cartao.recomendado { border-color: var(--azul); box-shadow: 0 0 0 1px var(--azul) inset; }
+.cartao h3 { margin: 0; font-size: 18px; }
+.cartao .det { color: var(--suave); font-size: 14px; flex: 1; }
+.cartao .tag { align-self: flex-start; font-size: 12px; color: var(--azul); background: rgba(31,163,214,.15); padding: 2px 9px; border-radius: 10px; }
+.cartao .botao { margin-top: 12px; text-align: center; }
+.qual-mac { margin-top: 22px; color: var(--suave); }
+.qual-mac summary { cursor: pointer; color: var(--texto); }
+
+.instrucoes { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.instrucoes ol { margin: 0; padding-left: 20px; color: #c3ccd6; }
+.instrucoes li { margin-bottom: 10px; }
+
+footer { max-width: var(--largura); margin: 0 auto; padding: 32px 24px 48px; color: var(--suave); font-size: 14px; border-top: 1px solid var(--borda); }
+
+@media (max-width: 980px) { .cartoes { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .cartoes { grid-template-columns: 1fr; } }
+@media (max-width: 860px) {
+  .hero { grid-template-columns: 1fr; padding: 32px 0 48px; gap: 36px; }
+  .hero-arte { order: -1; }
+  .mosaico { width: 240px; }
+  .passos, .instrucoes { grid-template-columns: 1fr; }
+  .topo nav a:not(.botao) { display: none; }
+}
